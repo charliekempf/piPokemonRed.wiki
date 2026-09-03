@@ -3,7 +3,7 @@
 The experiment transforms a fixed digit file into a fixed sequence of physical button presses. Given the same canonical starting state, configuration, timing, and emulator settings, replay is intended to reproduce the same trajectory.
 
 ```mermaid
-flowchart LR
+flowchart TD
     D[Local pi digit file] --> T[Read the next token]
     C[Tracked configuration] --> M[Choose button and repetitions]
     T --> M
