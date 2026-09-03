@@ -12,14 +12,24 @@ Open [the local server](http://127.0.0.1:8765/) in the Codex in-app browser. The
 
 | Setting | Default |
 | --- | --- |
-| Configuration/run | Statistical Walk / `statistical_walk` |
+| Configuration/run | Super Stride / `super_stride` |
 | Digit file | `data/pi_1b_digits.txt` |
 | Starting checkpoint selection | Penultimate playable checkpoint |
 | Playback | Paused, requested speed 10× |
 | Digit limit | Full available digit file |
 | Sound sample rate | 48,000 Hz |
 
-The full-file playback limit is verified in the current implementation; older help text that says “highest available checkpoint” is stale. A saved reviewer session can restore a previous position under the default launch path. Use explicit checkpoint arguments when you need a particular start.
+The full-file limit is aligned down to a complete input token. A saved reviewer
+position is restored only when it belongs to the selected run and its copied
+configuration is compatible. A remembered Statistical Walk session cannot replace
+Super Stride. Explicit `-Checkpoint` / `--checkpoint` values (including
+`penultimate`) and direct `--digits-consumed` choices override restoration.
+Missing or malformed saved state is ignored; manifest validation still applies.
+
+To select Statistical Walk explicitly, use
+`.\scripts\open_review.ps1 -RunName statistical_walk -Config config\statistical_walk.json`.
+For an existing run, select the exact digit file recorded in its manifest with
+`-Digits`; the default file is not a migration of older runs.
 
 ```powershell
 .\scripts\open_review.ps1 -Checkpoint latest -Speed 1

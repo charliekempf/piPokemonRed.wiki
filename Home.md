@@ -20,7 +20,7 @@ The input generator is deliberately blind. It does not see battles, menus, posit
 
 ## Two kinds of evidence
 
-**Canonical gameplay:** the September 1, 2026 audit records 196,000,000 digits consumed in `statistical_walk` using PyBoy 2.7.0. A digit count measures input replay, not completion of the game. The tracked [current project state](https://github.com/charliekempf/piPokemonRed/blob/main/docs/current_state.md) is the authority for published progress.
+**Canonical gameplay:** Super Stride is the default mode. The September 1, 2026 audit records **130,200 digits** for the default `super_stride` run; the **largest audited digit count is 196,000,000** in `statistical_walk`, using PyBoy 2.7.0. Changing the default does not add a new gameplay audit. A digit count measures input replay, not completion of the game. The tracked [current project state](https://github.com/charliekempf/piPokemonRed/blob/main/docs/current_state.md) is the authority for published progress.
 
 **Statistical estimation:** the September 2, 2026 CUDA audit records 100,000 completed Super Stride trials in a simplified Oak's Parcel model. Those trajectories use a seeded random generator and produce expected digit projections. They do not replay the canonical pi run or establish a real-game completion time.
 

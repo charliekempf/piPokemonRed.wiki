@@ -12,11 +12,13 @@ This page summarizes dated, explicitly audited findings. It does not read local 
 
 All use two digits per token. These figures describe input consumed in canonical runs, not probabilities of success, distances traveled, or whole-game completion. The configurations produce different inputs and durations; a larger count is not by itself evidence of a better strategy.
 
+Super Stride is now the default mode, with 130,200 audited gameplay digits. Statistical Walk retains the largest audited input count. This selection change does not update either audit date or any measured result.
+
 Source: [audited project-state record at revision 0aa6b7c](https://github.com/charliekempf/piPokemonRed/blob/0aa6b7c9a749875f1f6fe02abbb6f1001e268351/docs/project_state.json). The [current project state](https://github.com/charliekempf/piPokemonRed/blob/main/docs/current_state.md) remains the authority for later published updates.
 
 ## Super Stride CUDA audit: September 2, 2026
 
-This was a simplified first-passage estimator run, not the Statistical Walk game trajectory. All 100,000 trials reached the target; none was censored. The configured finite ceiling was 100,000,000,000 scheduled movement presses per trial, and every trial finished earlier.
+This was a simplified first-passage estimator run, separate from canonical PyBoy gameplay. All 100,000 trials reached the target; none was censored. The configured finite ceiling was 100,000,000,000 scheduled movement presses per trial, and every trial finished earlier.
 
 | Measure | Mean | Median | Maximum |
 | --- | ---: | ---: | ---: |

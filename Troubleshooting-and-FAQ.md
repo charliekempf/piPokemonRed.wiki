@@ -31,7 +31,7 @@ An apparently harmless change can matter: appending digits changes the full file
 
 **A numeric checkpoint cannot be found.** It must exist in the selected run. Use `-Checkpoint latest` to select the latest eligible checkpoint, or use the actual saved digit count. Penultimate falls back to the only checkpoint when necessary.
 
-**The start position differs from the expected default.** The reviewer may restore a saved session. Launch with an explicit checkpoint when you need a reproducible inspection point.
+**The start position differs from the expected default.** The reviewer restores a saved position only for the selected run with a compatible copied configuration. It cannot switch Super Stride to a remembered Statistical Walk run. Launch with an explicit checkpoint (even `-Checkpoint penultimate`) or direct `--digits-consumed` when you need a reproducible inspection point. Malformed saved state is ignored; manifest mismatches still block loading.
 
 **Playback is slower than the slider requests.** Requested speed is a target, not a throughput guarantee. Rendering, host load, and emulator work limit measured speed. Unlimited removes the requested cap; it does not guarantee a particular rate.
 

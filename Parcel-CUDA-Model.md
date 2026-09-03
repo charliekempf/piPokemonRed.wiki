@@ -42,7 +42,7 @@ The build script regenerates local world/compact map data and builds `tools/parc
 After building, run this small integration example:
 
 ```powershell
-.\scripts\run_parcel_cuda.ps1 -SkipBuild -Config config\statistical_walk.json -Seed 123 -Runs 128 -MaxMovementInputs 1000 -BatchSize 128 -CommandsPerLaunch 64 -Samples results\parcel_wiki_smoke.bin -Summary results\parcel_wiki_smoke.json -ProgressionHistogram results\parcel_wiki_smoke_histogram.json
+.\scripts\run_parcel_cuda.ps1 -SkipBuild -Config config\super_stride.json -Seed 123 -Runs 128 -MaxMovementInputs 1000 -BatchSize 128 -CommandsPerLaunch 64 -Samples results\parcel_wiki_smoke.bin -Summary results\parcel_wiki_smoke.json -ProgressionHistogram results\parcel_wiki_smoke_histogram.json
 py scripts\parcel_cuda_results.py results\parcel_wiki_smoke.bin
 py scripts\plot_parcel_cuda_progression_histogram.py --aggregate results\parcel_wiki_smoke_histogram.json
 ```
