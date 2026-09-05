@@ -7,7 +7,7 @@
 **Run and review**
 
 - [Running and Resuming Experiments](Running-and-Resuming-Experiments)
-- [Oracle Cloud Operations](Oracle-Cloud-Operations)
+- [Oracle Always Free Setup](Oracle-Cloud-Operations)
 - [Using the Web Reviewer](Using-the-Web-Reviewer)
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 

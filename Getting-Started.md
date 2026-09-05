@@ -2,6 +2,8 @@
 
 This walkthrough uses PowerShell on Windows and creates a short, bounded Super Stride run. It assumes a new checkout without an existing `super_stride` run. If you already have checkpoints, read [Running and Resuming Experiments](Running-and-Resuming-Experiments) first; a smaller digit target will not restart that run.
 
+Prefer to run on a cloud server? Follow [Oracle Always Free Setup](Oracle-Cloud-Operations) for the complete Windows-to-Ubuntu walkthrough, including account creation, SSH, installation and charting.
+
 ## 1. Prepare the checkout
 
 Install Python with the `py` launcher and Git, then obtain the source:
