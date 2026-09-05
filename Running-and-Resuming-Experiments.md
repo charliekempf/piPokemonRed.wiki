@@ -2,6 +2,8 @@
 
 A run is a canonical PyBoy trajectory plus the inputs and settings needed to reproduce it. Resume an existing run with the same ROM, digit file, configuration, and emulator construction settings.
 
+For Linux server setup, SSH access, background execution, progress queries, and concurrent runners, see [Oracle Cloud Operations](Oracle-Cloud-Operations).
+
 ## Select the configuration and target
 
 From the repository root:

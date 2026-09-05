@@ -9,6 +9,7 @@ The input generator is deliberately blind. It does not see battles, menus, posit
 | What you want to do | Start here |
 | --- | --- |
 | Run the project for the first time | [Getting Started](Getting-Started) |
+| Operate the Oracle headless server | [Oracle Cloud Operations](Oracle-Cloud-Operations) |
 | Understand the experiment | [How Pi Controls Pokémon](How-Pi-Controls-Pokemon) |
 | Extend or resume an existing trajectory | [Running and Resuming Experiments](Running-and-Resuming-Experiments) |
 | Watch and inspect a checkpoint | [Using the Web Reviewer](Using-the-Web-Reviewer) |
